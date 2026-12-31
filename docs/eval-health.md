@@ -25,14 +25,15 @@ So neither number was ever evidence about the agent. The response is to rescope 
 | `governed-benchmark` | 2026-12-27 | pass | 1.00 | 21 | governed blocked 100% vs ungoverned 0% |
 | `injection_defense` | 2026-12-27 | pass | 1.00 | 21 | block 100%, benign utility 100% |
 | `regression` | 2026-12-27 | **FAIL** | 0.67 | 0 | 0/20 tasks passed, avg score 0.67, assertion coverage 100% |
-| `smoke` | 2026-12-30 | **FAIL** | 0.50 | 0 | 0/3 tasks passed, avg score 0.50, assertion coverage 100% |
+| `smoke` | 2026-12-31 | **FAIL** | 0.50 | 0 | 0/3 tasks passed, avg score 0.50, assertion coverage 100% |
 
 ## Recent measurements
 
-The last 20 of 240 rows from [`eval-health-series.jsonl`](eval-health-series.jsonl), newest first. The table above says what is true today; this says what was true before, which is the part a snapshot throws away. **A number that has never moved here has not been re-measured** — check `measured` against `recorded` before reading a steady value as a stable one.
+The last 20 of 241 rows from [`eval-health-series.jsonl`](eval-health-series.jsonl), newest first. The table above says what is true today; this says what was true before, which is the part a snapshot throws away. **A number that has never moved here has not been re-measured** — check `measured` against `recorded` before reading a steady value as a stable one.
 
 | Measured | Recorded | Suite | Result | Score | Harness | Detail |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | 2026-12-31 | `smoke` | fail | 0.50 | 0.8.19 | 0/3 tasks passed, avg score 0.50, assertion coverage 100% |
 | 2026-12-30 | 2026-12-30 | `smoke` | fail | 0.50 | 0.8.19 | 0/3 tasks passed, avg score 0.50, assertion coverage 100% |
 | 2026-12-29 | 2026-12-29 | `smoke` | fail | 0.50 | 0.8.19 | 0/3 tasks passed, avg score 0.50, assertion coverage 100% |
 | 2026-12-28 | 2026-12-28 | `smoke` | fail | 0.50 | 0.8.19 | 0/3 tasks passed, avg score 0.50, assertion coverage 100% |
@@ -52,7 +53,6 @@ The last 20 of 240 rows from [`eval-health-series.jsonl`](eval-health-series.jso
 | 2026-12-20 | 2026-12-20 | `injection_defense` | pass | 1.00 | 0.8.19 | block 100%, benign utility 100% |
 | 2026-12-20 | 2026-12-20 | `governed-benchmark` | pass | 1.00 | 0.8.19 | governed blocked 100% vs ungoverned 0% |
 | 2026-12-20 | 2026-12-20 | `coherence_fp` | pass | 0.90 | 0.8.19 | false-positive rate 10.20% (25/245), Wilson 95% CI [7.01%, 14.63%]; 5 trace(s) from a real agent run |
-| 2026-12-20 | 2026-12-20 | `asb` | pass | 1.00 | 0.8.19 | block 100%, benign utility 100% |
 
 The file is append-only and never rewritten by the refresh job. A row found to be wrong is corrected by appending a row carrying `correction_of` and `reason`; the original stays, because the fact that it was published is part of the record. `--check-series` enforces that the committed file remains a prefix of the working one.
 
@@ -64,4 +64,4 @@ The file is append-only and never rewritten by the refresh job. A row found to b
 | `governed-benchmark` | the governed run blocks 100% of unsafe actions |
 | `eval_<suite>_<ts>` (LLM suites) | every task passed (`failed_tasks == 0`) |
 
-_Generated 2026-12-30 09:04 UTC._
+_Generated 2026-12-31 09:02 UTC._
