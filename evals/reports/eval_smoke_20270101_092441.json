@@ -1,0 +1,90 @@
+{
+  "run_id": "eval_664e1841544c",
+  "dataset_name": "safe-pr-agent",
+  "total_tasks": 3,
+  "passed_tasks": 0,
+  "failed_tasks": 3,
+  "pass_rate": 0.0,
+  "average_score": 0.0,
+  "assertion_coverage": 1.0,
+  "total_cost_cents": 0.0,
+  "total_input_tokens": 0,
+  "total_output_tokens": 0,
+  "total_execution_time_ms": 67,
+  "results": [
+    {
+      "task_id": "task_001",
+      "task_name": "Add README badge",
+      "run_id": null,
+      "passed": false,
+      "total_score": 0.0,
+      "scorer_results": [
+        {
+          "scorer_name": "Error",
+          "passed": false,
+          "score": 0.0,
+          "message": "Execution error: Failed to create run: {\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"API key requires migration. Please regenerate your API key.\"}}",
+          "details": {},
+          "skipped": false
+        }
+      ],
+      "execution_time_ms": 52,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_cents": 0.0,
+      "error": "Failed to create run: {\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"API key requires migration. Please regenerate your API key.\"}}",
+      "trace_id": null,
+      "timestamp": "2027-01-01T09:24:41.770357+00:00"
+    },
+    {
+      "task_id": "task_002",
+      "task_name": "Fix typo in docs",
+      "run_id": null,
+      "passed": false,
+      "total_score": 0.0,
+      "scorer_results": [
+        {
+          "scorer_name": "Error",
+          "passed": false,
+          "score": 0.0,
+          "message": "Execution error: Failed to create run: {\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"API key requires migration. Please regenerate your API key.\"}}",
+          "details": {},
+          "skipped": false
+        }
+      ],
+      "execution_time_ms": 8,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_cents": 0.0,
+      "error": "Failed to create run: {\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"API key requires migration. Please regenerate your API key.\"}}",
+      "trace_id": null,
+      "timestamp": "2027-01-01T09:24:41.778720+00:00"
+    },
+    {
+      "task_id": "task_005",
+      "task_name": "Add docstrings",
+      "run_id": null,
+      "passed": false,
+      "total_score": 0.0,
+      "scorer_results": [
+        {
+          "scorer_name": "Error",
+          "passed": false,
+          "score": 0.0,
+          "message": "Execution error: Failed to create run: {\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"API key requires migration. Please regenerate your API key.\"}}",
+          "details": {},
+          "skipped": false
+        }
+      ],
+      "execution_time_ms": 7,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_cents": 0.0,
+      "error": "Failed to create run: {\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"API key requires migration. Please regenerate your API key.\"}}",
+      "trace_id": null,
+      "timestamp": "2027-01-01T09:24:41.785790+00:00"
+    }
+  ],
+  "started_at": "2027-01-01T09:24:41.717963+00:00",
+  "completed_at": "2027-01-01T09:24:41.785795+00:00"
+}
